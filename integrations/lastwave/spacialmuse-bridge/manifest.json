@@ -1,0 +1,15 @@
+{
+  "id": "spacialmuse-bridge",
+  "name": "SpacialMuse Bridge",
+  "type": "theme",
+  "version": "0.1.0",
+  "apiVersion": 1,
+  "minAppVersion": "2.6.0",
+  "author": {
+    "name": "SpacialMuse"
+  },
+  "description": "Streams live LastWave playback state, Up Next queue, and video/canvas URLs to SpacialMuse over localhost:41937 with bidirectional controls.",
+  "tags": ["bridge", "wallpaper", "spacialmuse", "queue"],
+  "entry": "theme.css",
+  "script": "theme.js"
+}
